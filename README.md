@@ -4,7 +4,7 @@
 
 ## 这是什么
 
-一个课程大作业，也是一份可复现的端侧 LLM 实测记录。全程在自己手机上的 Termux 里完成：**不 root、不改系统**。
+一份可复现的端侧 LLM 实测记录。全程在自己手机上的 Termux 里完成：**不 root、不改系统**。
 
 - **设备**：三星 Galaxy S23+（SM-S9160），骁龙 8 Gen 2 for Galaxy，8 GB LPDDR5X，Android 16
 - **引擎**：llama.cpp（commit 879a9305），在 Termux 里用 clang 从源码编译
